@@ -56,7 +56,7 @@ fact AS (
         AND s.zip               IS NOT DISTINCT FROM l.zip
 
     LEFT JOIN dim_contributing_factor cf
-        ON s.contributing_factor IS NOT DISTINCT FROM cf.contributing_factor_description
+        ON s.contributing_factor IS NOT DISTINCT FROM cf.contributing_factor
 )
 
 SELECT * FROM fact
